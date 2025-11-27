@@ -15,9 +15,10 @@ try:
             print(f"The multiply of your two number is= {a*b}")
         case "/":
             if (b==0):
-                print("Can't devided by 0.")
+                print("Can't divided by 0.")
             else:
                 print(f"The divided of your two number is= {a/b}")
 
 except Exception as e:
+
     print("Enter a valid value of a and b.")
